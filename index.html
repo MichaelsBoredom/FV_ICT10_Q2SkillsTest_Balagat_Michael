@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>School Clubs</title>
+    <style>
+        body {
+            background-color: maroon;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: white;
+            color: maroon;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 50%;
+        }
+        .form-label {
+            font-weight: bold;
+        }
+        .btn {
+            background-color: maroon;
+            color: white;
+            width: 100%;
+        }
+        .btn:hover {
+            background-color: darkred;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f8f9fa;
+            color: maroon;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center">School Clubs</h1>
+        <p class="text-center">Select a club to view its details.</p>
+        <label for="club-select" class="form-label">Choose a club:</label>
+        <select id="club-select" class="form-select">
+            <option value="none" selected disabled>Select a club</option>
+            <option value="marching_band">Marching Band</option>
+            <option value="glee_club">Glee Club</option>
+            <option value="dance_club">Dance Club</option>
+            <option value="math_club">Math Club</option>
+            <option value="science_club">Science Club</option>
+            <option value="communications_arts_club">Communications Arts Club</option>
+            <option value="cocc">COCC (Cadet Officer Candidate Course)</option>
+            <option value="social_studies_club">Social Studies Club</option>
+            <option value="volleyball_varsity">Volleyball Varsity</option>
+            <option value="basketball_varsity">Basketball Varsity</option>
+        </select>
+        <br>
+        <button class="btn" py-click="display_club_info">Show Club Information</button>
+        <pre id="club.info"></pre>
+        <div id="output"></div>
+    </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
